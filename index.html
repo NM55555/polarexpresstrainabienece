@@ -73,6 +73,31 @@
       background: #000;
     }
 
+    .player {
+      position: fixed;
+      inset: 0;
+      background: #000;
+    }
+
+    .youtube-fallback {
+      position: absolute;
+      z-index: 1;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 9px 13px;
+      border-radius: 6px;
+      background: rgba(0, 0, 0, .75);
+      color: #fff;
+      font: 14px/1.2 system-ui, sans-serif;
+      text-decoration: none;
+    }
+
+    .youtube-fallback:hover,
+    .youtube-fallback:focus-visible {
+      text-decoration: underline;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       #play { transition: none; }
     }
@@ -87,13 +112,25 @@
     const cover = document.getElementById("cover");
 
     document.getElementById("play").addEventListener("click", () => {
+      const player = document.createElement("div");
+      player.className = "player";
+
       const video = document.createElement("iframe");
-      video.src = "https://www.youtube.com/embed/tmC1iYXb_og?autoplay=1&playsinline=1&start=61";
+      video.src = "https://www.youtube-nocookie.com/embed/tmC1iYXb_og?autoplay=1&playsinline=1&start=61";
       video.title = "Polar Express Train Ambience";
       video.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
       video.referrerPolicy = "strict-origin-when-cross-origin";
       video.allowFullscreen = true;
-      cover.replaceWith(video);
+
+      const fallback = document.createElement("a");
+      fallback.className = "youtube-fallback";
+      fallback.href = "https://www.youtube.com/watch?v=tmC1iYXb_og";
+      fallback.target = "_blank";
+      fallback.rel = "noopener noreferrer";
+      fallback.textContent = "Video not loading? Open on YouTube";
+
+      player.append(video, fallback);
+      cover.replaceWith(player);
     });
   </script>
 </body>
