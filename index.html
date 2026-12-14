@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#000">
+  <link rel="icon" href="data:,">
   <title>Polar Express Train Ambience</title>
   <style>
     * { box-sizing: border-box; }
@@ -20,7 +21,9 @@
       inset: 0;
       width: 100%;
       height: 100%;
-      background: #000 url("https://i.ytimg.com/vi/tmC1iYXb_og/maxresdefault.jpg") center / cover no-repeat;
+      background:
+        linear-gradient(180deg, rgba(4, 16, 35, .05), rgba(4, 16, 35, .35)),
+        #091827 url("cover.svg") center / cover no-repeat;
     }
 
     #play {
@@ -59,6 +62,22 @@
       border-color: transparent transparent transparent #fff;
     }
 
+    .open-link {
+      position: absolute;
+      left: 50%;
+      top: calc(50% + 58px);
+      transform: translateX(-50%);
+      color: #fff;
+      font: 600 14px/1.2 system-ui, sans-serif;
+      text-shadow: 0 2px 8px #000;
+      opacity: .85;
+    }
+
+    .open-link:hover,
+    .open-link:focus-visible {
+      opacity: 1;
+    }
+
     iframe {
       display: block;
       width: 100%;
@@ -75,6 +94,9 @@
 <body>
   <main id="cover" aria-label="Polar Express Train Ambience video cover">
     <button id="play" type="button" aria-label="Play Polar Express Train Ambience"></button>
+    <a class="open-link" href="https://www.youtube.com/watch?v=tmC1iYXb_og" target="_blank" rel="noopener noreferrer">
+      Open on YouTube
+    </a>
   </main>
 
   <script>

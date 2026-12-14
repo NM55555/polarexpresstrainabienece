@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Snowy Polar Express train at night">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#07111f"/>
+      <stop offset=".58" stop-color="#294b70"/>
+      <stop offset="1" stop-color="#b9d5e5"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f8fcff"/>
+      <stop offset="1" stop-color="#91b3c8"/>
+    </linearGradient>
+    <linearGradient id="engine" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#dcae63"/>
+      <stop offset="1" stop-color="#6f2d25"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1260" cy="150" r="62" fill="#fff4c9"/>
+  <circle cx="1260" cy="150" r="96" fill="#fff4c9" opacity=".16" filter="url(#glow)"/>
+
+  <g fill="#fff" opacity=".82">
+    <circle cx="180" cy="120" r="3"/>
+    <circle cx="380" cy="210" r="2"/>
+    <circle cx="575" cy="95" r="3"/>
+    <circle cx="760" cy="170" r="2"/>
+    <circle cx="1000" cy="90" r="2"/>
+    <circle cx="1450" cy="300" r="3"/>
+    <circle cx="260" cy="330" r="2"/>
+  </g>
+
+  <path d="M0 510 190 300 360 510 555 270 800 520 1030 315 1260 520 1450 330 1600 485V900H0Z" fill="#dceaf2" opacity=".45"/>
+  <path d="M0 590 230 420 450 585 690 390 940 590 1190 405 1410 570 1600 440V900H0Z" fill="#a9c7d9" opacity=".72"/>
+
+  <g fill="#102b3c">
+    <path d="M95 620l65-230 65 230h-42l-23-88-24 88z"/>
+    <path d="M210 622l48-177 50 177h-32l-18-67-18 67z"/>
+    <path d="M1330 610l75-260 75 260h-48l-27-99-27 99z"/>
+    <path d="M1450 620l55-200 58 200h-38l-20-77-21 77z"/>
+  </g>
+
+  <path d="M0 640Q300 540 560 640t540-20t500-30V900H0Z" fill="url(#snow)"/>
+
+  <g transform="translate(390 485)">
+    <path d="M40 190h740l-25 46H0z" fill="#263a49" opacity=".72"/>
+    <path d="M65 70h125v112H65z" fill="#193347" stroke="#e9c77d" stroke-width="8"/>
+    <path d="M78 83h45v47H78zM133 83h44v47h-44z" fill="#ffd77b"/>
+    <path d="M200 94h365v88H200z" fill="#963c2b" stroke="#e8c47d" stroke-width="8"/>
+    <path d="M220 107h65v45h-65zM305 107h65v45h-65zM390 107h65v45h-65zM475 107h65v45h-65z" fill="#ffd77b"/>
+    <path d="M560 112h110v70H560z" fill="#763126" stroke="#e8c47d" stroke-width="8"/>
+    <path d="M650 70h110v112H650z" fill="url(#engine)" stroke="#f0d18a" stroke-width="8"/>
+    <path d="M672 88h38v40h-38zM720 88h27v40h-27z" fill="#ffe29a"/>
+    <path d="M660 66h88l-20-29h-54z" fill="#372e32" stroke="#e8c47d" stroke-width="7"/>
+    <path d="M690 36V0h37v38" fill="#3c3438" stroke="#e8c47d" stroke-width="7"/>
+    <path d="M693 0c-48-28 25-43-4-78 70 36 4 52 47 78" fill="#d8e6ee" opacity=".5"/>
+    <circle cx="115" cy="190" r="30" fill="#202b34" stroke="#d7b86f" stroke-width="8"/>
+    <circle cx="290" cy="190" r="30" fill="#202b34" stroke="#d7b86f" stroke-width="8"/>
+    <circle cx="500" cy="190" r="30" fill="#202b34" stroke="#d7b86f" stroke-width="8"/>
+    <circle cx="700" cy="190" r="30" fill="#202b34" stroke="#d7b86f" stroke-width="8"/>
+    <path d="M0 239h820M0 260h820" stroke="#3b4d59" stroke-width="9"/>
+  </g>
+
+  <path d="M0 750Q350 690 650 750t600-10t350-40V900H0Z" fill="#f8fcff" opacity=".82"/>
+</svg>
